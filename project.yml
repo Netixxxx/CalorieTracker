@@ -1,0 +1,119 @@
+name: CalorieTracker
+options:
+  bundleIdPrefix: com.grunskiy
+  deploymentTarget:
+    macOS: "14.0"
+    iOS: "17.0"
+  xcodeVersion: "16"
+  createIntermediateGroups: true
+
+packages:
+  GRDB:
+    url: https://github.com/groue/GRDB.swift
+    from: 6.29.3
+
+targets:
+  CalorieTracker-macOS:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: Shared
+      - path: macOS
+        excludes:
+          - "Assets.xcassets"
+    resources:
+      - path: macOS/Assets.xcassets
+    dependencies:
+      - package: GRDB
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.grunskiy.calorietracker
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        INFOPLIST_FILE: macOS/Info.plist
+        SWIFT_VERSION: "5.9"
+    entitlements:
+      path: macOS/macOS.entitlements
+      properties:
+        com.apple.security.app-sandbox: false
+
+  CalorieTracker-iOS:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Shared
+      - path: iOS
+        excludes:
+          - "Assets.xcassets"
+      - path: watchShared
+        excludes:
+          - "WatchSharedStore.swift"
+    resources:
+      - path: iOS/Assets.xcassets
+    dependencies:
+      - package: GRDB
+      - sdk: HealthKit.framework
+      - sdk: WatchConnectivity.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.grunskiy.calorietracker.ios
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        INFOPLIST_FILE: iOS/Info.plist
+        SWIFT_VERSION: "5.9"
+    entitlements:
+      path: iOS/iOS.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+
+  CalorieTracker-watchOS:
+    type: application
+    platform: watchOS
+    deploymentTarget: "10.0"
+    sources:
+      - path: watchShared
+      - path: watchOS
+        excludes:
+          - "Assets.xcassets"
+    dependencies:
+      - target: CalorieTracker-watchOSWidget
+        embed: true
+      - sdk: WidgetKit.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.grunskiy.calorietracker.watch
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        INFOPLIST_FILE: watchOS/Info.plist
+        SWIFT_VERSION: "5.9"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    entitlements:
+      path: watchOS/watchOS.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.grunskiy.calorietracker.watch
+
+  CalorieTracker-watchOSWidget:
+    type: app-extension
+    platform: watchOS
+    deploymentTarget: "10.0"
+    sources:
+      - path: watchShared
+      - path: watchOSWidget
+    dependencies:
+      - sdk: WidgetKit.framework
+      - sdk: SwiftUI.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.grunskiy.calorietracker.watch.widget
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        INFOPLIST_FILE: watchOSWidget/Info.plist
+        SWIFT_VERSION: "5.9"
+    entitlements:
+      path: watchOSWidget/watchOSWidget.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.grunskiy.calorietracker.watch

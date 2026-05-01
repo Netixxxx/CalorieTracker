@@ -1,0 +1,978 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01EDAA1F77A0166423A212C8 /* WatchSharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65B3CAED07FA60088B90B3C4 /* WatchSharedStore.swift */; };
+		0349523000B7992D5B4ADB44 /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = 922133FC443BA3C4D6EE2068 /* GRDB */; };
+		050C98AC9B428575F361AFE0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D82EEAA33967715C45EE6B7 /* ContentView.swift */; };
+		07BE1EF0044D87A7304C09A9 /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D645755DFC042C870939CC /* HealthKitService.swift */; };
+		0A178F5F48B810CF6D3AB0A3 /* WatchSharedTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = E347A600B64D118DC7CB9C79 /* WatchSharedTypes.swift */; };
+		1875340AE51B9C1090FD29B3 /* WatchSessionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3920669986721931BFA19AD3 /* WatchSessionHandler.swift */; };
+		221CA6DF8C28FC28D53F4607 /* LocalExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 791D7AE25DA40B08FB5F72F4 /* LocalExport.swift */; };
+		2464A684BE8727864AB897BA /* ProductsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AE1C56B118CE1D94BC9B4A5 /* ProductsView.swift */; };
+		2538609EC98597681392CAB0 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA16790DE450A80C16290660 /* NotificationService.swift */; };
+		26D1AA105C805C0AC37F7069 /* CalorieTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BE294C1D379CE414ABB6237 /* CalorieTrackerApp.swift */; };
+		278CEFA5D81567DCC63CAAD0 /* YandexDiskSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 812F931D0146C9AF9A0502C1 /* YandexDiskSync.swift */; };
+		2C8D8CB29F499CB38096C9EB /* ActivityRingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DF4D63C5BCDBA443BE0261E /* ActivityRingsView.swift */; };
+		2CAB8686A7F8119F13C38184 /* AppDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 759025CE7D9497952B8A6079 /* AppDatabase.swift */; };
+		339BAC35D0D65CC6B2C1E844 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17B9B3C933131FA26AEE6435 /* Colors.swift */; };
+		3490E6BE312F6ED47C4414F9 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17B9B3C933131FA26AEE6435 /* Colors.swift */; };
+		3AD678486DADE2E0DE6C7DEB /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6057527804101EB9535E583 /* Models.swift */; };
+		3D1F520C49891A22657BFE89 /* WatchSharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65B3CAED07FA60088B90B3C4 /* WatchSharedStore.swift */; };
+		40F5C52CD96A2037B4C6CE3D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B98AC3AA05DC6C0CAC8008C1 /* Assets.xcassets */; };
+		44F2F29A584975702995BD1A /* YandexDiskSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 812F931D0146C9AF9A0502C1 /* YandexDiskSync.swift */; };
+		465EACA8B695348E39245867 /* ProductsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AE1C56B118CE1D94BC9B4A5 /* ProductsView.swift */; };
+		48C3CE5280803754C07F0B14 /* WatchConnectivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 46C98766165DBCD1A9B040DD /* WatchConnectivity.framework */; };
+		4C11D5FEDE2CD1376046584A /* InsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA22872D204E030CCD2B33E3 /* InsightsView.swift */; };
+		4C4D4B51F4D5190994FFE379 /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D645755DFC042C870939CC /* HealthKitService.swift */; };
+		4CF4DD2C716A6B3E20A78EE9 /* NotificationNames.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87EC8A5B45CD8439F1016809 /* NotificationNames.swift */; };
+		51DAC1E8462F954ECF7CE9E7 /* WatchDiaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 379B25E0D01756B12EF18FF4 /* WatchDiaryView.swift */; };
+		54AF245D2923E8D43C6937E9 /* WatchSharedTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = E347A600B64D118DC7CB9C79 /* WatchSharedTypes.swift */; };
+		5618857529955590BA202341 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B01EA3AE7013B74E3AB0AB9E /* WidgetKit.framework */; };
+		5889261C117C52BFFF8C27A6 /* AppDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 759025CE7D9497952B8A6079 /* AppDatabase.swift */; };
+		58D10E495D047F6B8177953C /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = C394D1A99EE79820C4103AA9 /* GRDB */; };
+		5B740BAC990B963EC76D040C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B98AC3AA05DC6C0CAC8008C1 /* Assets.xcassets */; };
+		5EB4B3A0746FC173CBDED8E7 /* AddMealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AF760DCF06528BA85FEA4B5 /* AddMealView.swift */; };
+		623AFB442132122FFF65FFD0 /* WatchAddMealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C074D715DAC0A94A22F0D193 /* WatchAddMealView.swift */; };
+		71E5F50E22AA4419429906C0 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BF995ABB18EF8FB8C4045B6A /* SwiftUI.framework */; };
+		722D4EDA9F49F6BDD829CBA5 /* CalorieTracker-watchOSWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3D02BCF15481FA1E1D74C067 /* CalorieTracker-watchOSWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		774157B1A76E8F9CD9205F1C /* CalorieTrackerWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C17CCB798868A3F98A0E3E1 /* CalorieTrackerWatchApp.swift */; };
+		7805B23E99E61237667236B3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D82EEAA33967715C45EE6B7 /* ContentView.swift */; };
+		7D8B5880B54BBBFA4FE1E1FD /* HealthKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BB74524B10AE060A7364010C /* HealthKit.framework */; };
+		822025D70404BBDB4E7A7713 /* AddMealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AF760DCF06528BA85FEA4B5 /* AddMealView.swift */; };
+		85D61583BDF7892B2B7C698C /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA16790DE450A80C16290660 /* NotificationService.swift */; };
+		8911338CEBFAA669C38CA43D /* DeepSeekService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E276B75252A85637A8A6D95D /* DeepSeekService.swift */; };
+		8DA48964148576E313D306E0 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A528A6608F2FBFECC6639398 /* SettingsView.swift */; };
+		99BDCEEF9C424E3683686DBD /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6057527804101EB9535E583 /* Models.swift */; };
+		A1915E361FAF46EF276A3E6F /* Migrations.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5E9A70E501ACD4AA38D4597 /* Migrations.swift */; };
+		A302C0A37B0B1A12CDA7BF1D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A528A6608F2FBFECC6639398 /* SettingsView.swift */; };
+		A4B4428A7F13C6EDB1AF2C02 /* DeepSeekService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E276B75252A85637A8A6D95D /* DeepSeekService.swift */; };
+		A66DCD2AEB41F90F88A3EF48 /* MonthRingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3F58754A2E63BFC0D0DF880 /* MonthRingsView.swift */; };
+		A71200C879B7DF44576B202B /* WatchSharedTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = E347A600B64D118DC7CB9C79 /* WatchSharedTypes.swift */; };
+		A7C22E9363778DF18B670DF4 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72C5FF9B20020EA3FC95AAB2 /* AppDelegate.swift */; };
+		A98FA89CCF945B24EAF574E4 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110B4D6C54B56032B9702AEC /* ProfileView.swift */; };
+		AF56EB8E3ABC2D8C0FA70783 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110B4D6C54B56032B9702AEC /* ProfileView.swift */; };
+		B4624C218E5D96195B1845BB /* InsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA22872D204E030CCD2B33E3 /* InsightsView.swift */; };
+		B93B4B276848B95DA9BFA209 /* CalorieWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF8614C42AD6C184C968CEC2 /* CalorieWidget.swift */; };
+		B98F9079D7C2A9EFB4DBB82B /* ActivityRingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DF4D63C5BCDBA443BE0261E /* ActivityRingsView.swift */; };
+		C143E390CEB008F129B58418 /* WatchConnectivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE3581C63BF9B6B77A6C7EBE /* WatchConnectivityService.swift */; };
+		C6CF8EA91AEB01B48AE3097B /* LocalExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 791D7AE25DA40B08FB5F72F4 /* LocalExport.swift */; };
+		C881B9B4DE71757C8075F0B0 /* CalorieTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BE294C1D379CE414ABB6237 /* CalorieTrackerApp.swift */; };
+		CCA3786C6A0E3047001E50E6 /* Migrations.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5E9A70E501ACD4AA38D4597 /* Migrations.swift */; };
+		DE4431F494888DFB9D883EA9 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B01EA3AE7013B74E3AB0AB9E /* WidgetKit.framework */; };
+		E82F383745387DAF8AEEE9DE /* MonthRingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3F58754A2E63BFC0D0DF880 /* MonthRingsView.swift */; };
+		E95FD7BA90939AA7A7DFEA58 /* DiaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C36D5BE96E656505BB7A6E7 /* DiaryView.swift */; };
+		F164DD9D51ECCBBC8D394A6B /* DiaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C36D5BE96E656505BB7A6E7 /* DiaryView.swift */; };
+		FC44D23B0886AF0F94BA27C3 /* CalorieWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA559389A19D259757541D3E /* CalorieWidgetBundle.swift */; };
+		FE8BE93330CA257ECFADAED9 /* NotificationNames.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87EC8A5B45CD8439F1016809 /* NotificationNames.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F5C7E944B1E5D0673EA5A32A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DACAFB4BE3FF8760DA0BAE36 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A01F189954EF1F716919AA54;
+			remoteInfo = "CalorieTracker-watchOSWidget";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D9B14AD78804B3A57B5A44AE /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				722D4EDA9F49F6BDD829CBA5 /* CalorieTracker-watchOSWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		110B4D6C54B56032B9702AEC /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		17B9B3C933131FA26AEE6435 /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
+		190C7DD854C039B00F97D3B1 /* iOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = iOS.entitlements; sourceTree = "<group>"; };
+		1FDD18484132DEA714BB6FA8 /* CalorieTracker-macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "CalorieTracker-macOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		221987DF3DFCD71493233AD7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		29C76FBB7F57A002C1938944 /* watchOSWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = watchOSWidget.entitlements; sourceTree = "<group>"; };
+		300F7534FC3E9A92B8474798 /* watchOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = watchOS.entitlements; sourceTree = "<group>"; };
+		379B25E0D01756B12EF18FF4 /* WatchDiaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchDiaryView.swift; sourceTree = "<group>"; };
+		3920669986721931BFA19AD3 /* WatchSessionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSessionHandler.swift; sourceTree = "<group>"; };
+		39D645755DFC042C870939CC /* HealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitService.swift; sourceTree = "<group>"; };
+		3D02BCF15481FA1E1D74C067 /* CalorieTracker-watchOSWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "CalorieTracker-watchOSWidget.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D77EF8834D6D04DA9BAC7A6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		46C98766165DBCD1A9B040DD /* WatchConnectivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WatchConnectivity.framework; path = System/Library/Frameworks/WatchConnectivity.framework; sourceTree = SDKROOT; };
+		5AE1C56B118CE1D94BC9B4A5 /* ProductsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductsView.swift; sourceTree = "<group>"; };
+		5C36D5BE96E656505BB7A6E7 /* DiaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiaryView.swift; sourceTree = "<group>"; };
+		65B3CAED07FA60088B90B3C4 /* WatchSharedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSharedStore.swift; sourceTree = "<group>"; };
+		66599F581D6AEED1060F93A9 /* CalorieTracker-watchOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "CalorieTracker-watchOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6C17CCB798868A3F98A0E3E1 /* CalorieTrackerWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalorieTrackerWatchApp.swift; sourceTree = "<group>"; };
+		72C5FF9B20020EA3FC95AAB2 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		759025CE7D9497952B8A6079 /* AppDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDatabase.swift; sourceTree = "<group>"; };
+		791D7AE25DA40B08FB5F72F4 /* LocalExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalExport.swift; sourceTree = "<group>"; };
+		812F931D0146C9AF9A0502C1 /* YandexDiskSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YandexDiskSync.swift; sourceTree = "<group>"; };
+		87EC8A5B45CD8439F1016809 /* NotificationNames.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationNames.swift; sourceTree = "<group>"; };
+		8AF760DCF06528BA85FEA4B5 /* AddMealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddMealView.swift; sourceTree = "<group>"; };
+		8D82EEAA33967715C45EE6B7 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8DF4D63C5BCDBA443BE0261E /* ActivityRingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityRingsView.swift; sourceTree = "<group>"; };
+		9BE294C1D379CE414ABB6237 /* CalorieTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalorieTrackerApp.swift; sourceTree = "<group>"; };
+		A528A6608F2FBFECC6639398 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A6057527804101EB9535E583 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		B01EA3AE7013B74E3AB0AB9E /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		B3F58754A2E63BFC0D0DF880 /* MonthRingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthRingsView.swift; sourceTree = "<group>"; };
+		B98AC3AA05DC6C0CAC8008C1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB74524B10AE060A7364010C /* HealthKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKit.framework; path = System/Library/Frameworks/HealthKit.framework; sourceTree = SDKROOT; };
+		BF8614C42AD6C184C968CEC2 /* CalorieWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalorieWidget.swift; sourceTree = "<group>"; };
+		BF995ABB18EF8FB8C4045B6A /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		C074D715DAC0A94A22F0D193 /* WatchAddMealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchAddMealView.swift; sourceTree = "<group>"; };
+		C810C0A58758D7414C6F81D0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		CA16790DE450A80C16290660 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		CA559389A19D259757541D3E /* CalorieWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalorieWidgetBundle.swift; sourceTree = "<group>"; };
+		D723449A0A04C01F853E3E12 /* macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = macOS.entitlements; sourceTree = "<group>"; };
+		DEDDC936A5A35FD4B1AA7C4D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E276B75252A85637A8A6D95D /* DeepSeekService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepSeekService.swift; sourceTree = "<group>"; };
+		E347A600B64D118DC7CB9C79 /* WatchSharedTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSharedTypes.swift; sourceTree = "<group>"; };
+		E50A0B6764F88331193985E5 /* CalorieTracker-iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "CalorieTracker-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA22872D204E030CCD2B33E3 /* InsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsView.swift; sourceTree = "<group>"; };
+		F5E9A70E501ACD4AA38D4597 /* Migrations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Migrations.swift; sourceTree = "<group>"; };
+		FE3581C63BF9B6B77A6C7EBE /* WatchConnectivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		76EBD6F55E6A547B458F937B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5618857529955590BA202341 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		78E5D7CB4B070A336E4AA973 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0349523000B7992D5B4ADB44 /* GRDB in Frameworks */,
+				7D8B5880B54BBBFA4FE1E1FD /* HealthKit.framework in Frameworks */,
+				48C3CE5280803754C07F0B14 /* WatchConnectivity.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94F7FCAA329B66C526C4BDC2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				58D10E495D047F6B8177953C /* GRDB in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C0F75991F2779507AD01D277 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE4431F494888DFB9D883EA9 /* WidgetKit.framework in Frameworks */,
+				71E5F50E22AA4419429906C0 /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0CBD36796ADCDDDA4428D010 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				8D82EEAA33967715C45EE6B7 /* ContentView.swift */,
+				71BDDFDD187FF5B6D4121754 /* Diary */,
+				6E105304146D2B6BA0A5C87F /* Insights */,
+				417052ADFABDB1A7CFA6D34C /* Products */,
+				EDBDB274542CCB3E30DF4890 /* Profile */,
+				3110B183996B32713FA986BE /* Settings */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		266EC6C495BF28CD69AD0DC6 /* watchOS */ = {
+			isa = PBXGroup;
+			children = (
+				6C17CCB798868A3F98A0E3E1 /* CalorieTrackerWatchApp.swift */,
+				221987DF3DFCD71493233AD7 /* Info.plist */,
+				C074D715DAC0A94A22F0D193 /* WatchAddMealView.swift */,
+				FE3581C63BF9B6B77A6C7EBE /* WatchConnectivityService.swift */,
+				379B25E0D01756B12EF18FF4 /* WatchDiaryView.swift */,
+				300F7534FC3E9A92B8474798 /* watchOS.entitlements */,
+			);
+			path = watchOS;
+			sourceTree = "<group>";
+		};
+		29EED1B154BDFF0EA6D1A9B7 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				72C5FF9B20020EA3FC95AAB2 /* AppDelegate.swift */,
+				DEDDC936A5A35FD4B1AA7C4D /* Info.plist */,
+				190C7DD854C039B00F97D3B1 /* iOS.entitlements */,
+				3920669986721931BFA19AD3 /* WatchSessionHandler.swift */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		2F6A9466DD09F80EEE2DF6DD = {
+			isa = PBXGroup;
+			children = (
+				29EED1B154BDFF0EA6D1A9B7 /* iOS */,
+				DA5F4A7F300B0A90BF797D68 /* macOS */,
+				6DDA64D9CB85995F9F7E92D8 /* Shared */,
+				266EC6C495BF28CD69AD0DC6 /* watchOS */,
+				BDC7C20B4773D1D6E2B3E5FD /* watchOSWidget */,
+				4095995D42AF7E06A6108CD8 /* watchShared */,
+				F5D53E256C01457A39614CBB /* Frameworks */,
+				51784D51C55F17F2CE626A66 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3110B183996B32713FA986BE /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				A528A6608F2FBFECC6639398 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		4095995D42AF7E06A6108CD8 /* watchShared */ = {
+			isa = PBXGroup;
+			children = (
+				65B3CAED07FA60088B90B3C4 /* WatchSharedStore.swift */,
+				E347A600B64D118DC7CB9C79 /* WatchSharedTypes.swift */,
+			);
+			path = watchShared;
+			sourceTree = "<group>";
+		};
+		417052ADFABDB1A7CFA6D34C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5AE1C56B118CE1D94BC9B4A5 /* ProductsView.swift */,
+			);
+			path = Products;
+			sourceTree = "<group>";
+		};
+		49E1BE1C17C405C42DB40D72 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				17B9B3C933131FA26AEE6435 /* Colors.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		4CEC3A5CA59D2EDFA34E4C9D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E276B75252A85637A8A6D95D /* DeepSeekService.swift */,
+				39D645755DFC042C870939CC /* HealthKitService.swift */,
+				CA16790DE450A80C16290660 /* NotificationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		51784D51C55F17F2CE626A66 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E50A0B6764F88331193985E5 /* CalorieTracker-iOS.app */,
+				1FDD18484132DEA714BB6FA8 /* CalorieTracker-macOS.app */,
+				66599F581D6AEED1060F93A9 /* CalorieTracker-watchOS.app */,
+				3D02BCF15481FA1E1D74C067 /* CalorieTracker-watchOSWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6DDA64D9CB85995F9F7E92D8 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B98AC3AA05DC6C0CAC8008C1 /* Assets.xcassets */,
+				9BE294C1D379CE414ABB6237 /* CalorieTrackerApp.swift */,
+				87EC8A5B45CD8439F1016809 /* NotificationNames.swift */,
+				B4ED59F67D79E1D923166E5B /* Database */,
+				49E1BE1C17C405C42DB40D72 /* Design */,
+				0CBD36796ADCDDDA4428D010 /* Features */,
+				9C9B0C12FA1325549638F7C3 /* Models */,
+				4CEC3A5CA59D2EDFA34E4C9D /* Services */,
+				FAA108BBF0746D435E898C44 /* Sync */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		6E105304146D2B6BA0A5C87F /* Insights */ = {
+			isa = PBXGroup;
+			children = (
+				EA22872D204E030CCD2B33E3 /* InsightsView.swift */,
+			);
+			path = Insights;
+			sourceTree = "<group>";
+		};
+		71BDDFDD187FF5B6D4121754 /* Diary */ = {
+			isa = PBXGroup;
+			children = (
+				8DF4D63C5BCDBA443BE0261E /* ActivityRingsView.swift */,
+				8AF760DCF06528BA85FEA4B5 /* AddMealView.swift */,
+				5C36D5BE96E656505BB7A6E7 /* DiaryView.swift */,
+				B3F58754A2E63BFC0D0DF880 /* MonthRingsView.swift */,
+			);
+			path = Diary;
+			sourceTree = "<group>";
+		};
+		9C9B0C12FA1325549638F7C3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A6057527804101EB9535E583 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B4ED59F67D79E1D923166E5B /* Database */ = {
+			isa = PBXGroup;
+			children = (
+				759025CE7D9497952B8A6079 /* AppDatabase.swift */,
+				F5E9A70E501ACD4AA38D4597 /* Migrations.swift */,
+			);
+			path = Database;
+			sourceTree = "<group>";
+		};
+		BDC7C20B4773D1D6E2B3E5FD /* watchOSWidget */ = {
+			isa = PBXGroup;
+			children = (
+				BF8614C42AD6C184C968CEC2 /* CalorieWidget.swift */,
+				CA559389A19D259757541D3E /* CalorieWidgetBundle.swift */,
+				3D77EF8834D6D04DA9BAC7A6 /* Info.plist */,
+				29C76FBB7F57A002C1938944 /* watchOSWidget.entitlements */,
+			);
+			path = watchOSWidget;
+			sourceTree = "<group>";
+		};
+		DA5F4A7F300B0A90BF797D68 /* macOS */ = {
+			isa = PBXGroup;
+			children = (
+				C810C0A58758D7414C6F81D0 /* Info.plist */,
+				D723449A0A04C01F853E3E12 /* macOS.entitlements */,
+			);
+			path = macOS;
+			sourceTree = "<group>";
+		};
+		EDBDB274542CCB3E30DF4890 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				110B4D6C54B56032B9702AEC /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		F5D53E256C01457A39614CBB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BB74524B10AE060A7364010C /* HealthKit.framework */,
+				BF995ABB18EF8FB8C4045B6A /* SwiftUI.framework */,
+				46C98766165DBCD1A9B040DD /* WatchConnectivity.framework */,
+				B01EA3AE7013B74E3AB0AB9E /* WidgetKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		FAA108BBF0746D435E898C44 /* Sync */ = {
+			isa = PBXGroup;
+			children = (
+				791D7AE25DA40B08FB5F72F4 /* LocalExport.swift */,
+				812F931D0146C9AF9A0502C1 /* YandexDiskSync.swift */,
+			);
+			path = Sync;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		245EFC618A2AAE73075F9910 /* CalorieTracker-watchOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3EC41A01F24342BDF4D7642F /* Build configuration list for PBXNativeTarget "CalorieTracker-watchOS" */;
+			buildPhases = (
+				7D7286C9FD68B86E824BDCF5 /* Sources */,
+				76EBD6F55E6A547B458F937B /* Frameworks */,
+				D9B14AD78804B3A57B5A44AE /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C831735164A4A41B314B80EA /* PBXTargetDependency */,
+			);
+			name = "CalorieTracker-watchOS";
+			packageProductDependencies = (
+			);
+			productName = "CalorieTracker-watchOS";
+			productReference = 66599F581D6AEED1060F93A9 /* CalorieTracker-watchOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		457D8218BED894F6B2EC272E /* CalorieTracker-macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 97F73FA3727341171118EB2A /* Build configuration list for PBXNativeTarget "CalorieTracker-macOS" */;
+			buildPhases = (
+				2497B3579E663B01002707CB /* Sources */,
+				FD0679474CB15B383D5FDCEE /* Resources */,
+				94F7FCAA329B66C526C4BDC2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "CalorieTracker-macOS";
+			packageProductDependencies = (
+				C394D1A99EE79820C4103AA9 /* GRDB */,
+			);
+			productName = "CalorieTracker-macOS";
+			productReference = 1FDD18484132DEA714BB6FA8 /* CalorieTracker-macOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		95D790B4A0E80B7E22F085F8 /* CalorieTracker-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2A00862C27E5F328C231626A /* Build configuration list for PBXNativeTarget "CalorieTracker-iOS" */;
+			buildPhases = (
+				2964AA9E9D6F0D660DA9BACB /* Sources */,
+				1DD094576694C252D054E8BD /* Resources */,
+				78E5D7CB4B070A336E4AA973 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "CalorieTracker-iOS";
+			packageProductDependencies = (
+				922133FC443BA3C4D6EE2068 /* GRDB */,
+			);
+			productName = "CalorieTracker-iOS";
+			productReference = E50A0B6764F88331193985E5 /* CalorieTracker-iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A01F189954EF1F716919AA54 /* CalorieTracker-watchOSWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE62E3CC221F8B82861A7D9B /* Build configuration list for PBXNativeTarget "CalorieTracker-watchOSWidget" */;
+			buildPhases = (
+				D8B043169187ED255DA9E69E /* Sources */,
+				C0F75991F2779507AD01D277 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "CalorieTracker-watchOSWidget";
+			packageProductDependencies = (
+			);
+			productName = "CalorieTracker-watchOSWidget";
+			productReference = 3D02BCF15481FA1E1D74C067 /* CalorieTracker-watchOSWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DACAFB4BE3FF8760DA0BAE36 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = E9D16DCA08F02FCB8F78E052 /* Build configuration list for PBXProject "CalorieTracker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2F6A9466DD09F80EEE2DF6DD;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C9087E0AE535493BFBF445EF /* XCRemoteSwiftPackageReference "GRDB" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 51784D51C55F17F2CE626A66 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				95D790B4A0E80B7E22F085F8 /* CalorieTracker-iOS */,
+				457D8218BED894F6B2EC272E /* CalorieTracker-macOS */,
+				245EFC618A2AAE73075F9910 /* CalorieTracker-watchOS */,
+				A01F189954EF1F716919AA54 /* CalorieTracker-watchOSWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1DD094576694C252D054E8BD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B740BAC990B963EC76D040C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FD0679474CB15B383D5FDCEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40F5C52CD96A2037B4C6CE3D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2497B3579E663B01002707CB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2C8D8CB29F499CB38096C9EB /* ActivityRingsView.swift in Sources */,
+				5EB4B3A0746FC173CBDED8E7 /* AddMealView.swift in Sources */,
+				2CAB8686A7F8119F13C38184 /* AppDatabase.swift in Sources */,
+				26D1AA105C805C0AC37F7069 /* CalorieTrackerApp.swift in Sources */,
+				339BAC35D0D65CC6B2C1E844 /* Colors.swift in Sources */,
+				7805B23E99E61237667236B3 /* ContentView.swift in Sources */,
+				A4B4428A7F13C6EDB1AF2C02 /* DeepSeekService.swift in Sources */,
+				F164DD9D51ECCBBC8D394A6B /* DiaryView.swift in Sources */,
+				07BE1EF0044D87A7304C09A9 /* HealthKitService.swift in Sources */,
+				B4624C218E5D96195B1845BB /* InsightsView.swift in Sources */,
+				C6CF8EA91AEB01B48AE3097B /* LocalExport.swift in Sources */,
+				CCA3786C6A0E3047001E50E6 /* Migrations.swift in Sources */,
+				99BDCEEF9C424E3683686DBD /* Models.swift in Sources */,
+				A66DCD2AEB41F90F88A3EF48 /* MonthRingsView.swift in Sources */,
+				FE8BE93330CA257ECFADAED9 /* NotificationNames.swift in Sources */,
+				2538609EC98597681392CAB0 /* NotificationService.swift in Sources */,
+				2464A684BE8727864AB897BA /* ProductsView.swift in Sources */,
+				AF56EB8E3ABC2D8C0FA70783 /* ProfileView.swift in Sources */,
+				8DA48964148576E313D306E0 /* SettingsView.swift in Sources */,
+				278CEFA5D81567DCC63CAAD0 /* YandexDiskSync.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2964AA9E9D6F0D660DA9BACB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B98F9079D7C2A9EFB4DBB82B /* ActivityRingsView.swift in Sources */,
+				822025D70404BBDB4E7A7713 /* AddMealView.swift in Sources */,
+				5889261C117C52BFFF8C27A6 /* AppDatabase.swift in Sources */,
+				A7C22E9363778DF18B670DF4 /* AppDelegate.swift in Sources */,
+				C881B9B4DE71757C8075F0B0 /* CalorieTrackerApp.swift in Sources */,
+				3490E6BE312F6ED47C4414F9 /* Colors.swift in Sources */,
+				050C98AC9B428575F361AFE0 /* ContentView.swift in Sources */,
+				8911338CEBFAA669C38CA43D /* DeepSeekService.swift in Sources */,
+				E95FD7BA90939AA7A7DFEA58 /* DiaryView.swift in Sources */,
+				4C4D4B51F4D5190994FFE379 /* HealthKitService.swift in Sources */,
+				4C11D5FEDE2CD1376046584A /* InsightsView.swift in Sources */,
+				221CA6DF8C28FC28D53F4607 /* LocalExport.swift in Sources */,
+				A1915E361FAF46EF276A3E6F /* Migrations.swift in Sources */,
+				3AD678486DADE2E0DE6C7DEB /* Models.swift in Sources */,
+				E82F383745387DAF8AEEE9DE /* MonthRingsView.swift in Sources */,
+				4CF4DD2C716A6B3E20A78EE9 /* NotificationNames.swift in Sources */,
+				85D61583BDF7892B2B7C698C /* NotificationService.swift in Sources */,
+				465EACA8B695348E39245867 /* ProductsView.swift in Sources */,
+				A98FA89CCF945B24EAF574E4 /* ProfileView.swift in Sources */,
+				A302C0A37B0B1A12CDA7BF1D /* SettingsView.swift in Sources */,
+				1875340AE51B9C1090FD29B3 /* WatchSessionHandler.swift in Sources */,
+				A71200C879B7DF44576B202B /* WatchSharedTypes.swift in Sources */,
+				44F2F29A584975702995BD1A /* YandexDiskSync.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D7286C9FD68B86E824BDCF5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				774157B1A76E8F9CD9205F1C /* CalorieTrackerWatchApp.swift in Sources */,
+				623AFB442132122FFF65FFD0 /* WatchAddMealView.swift in Sources */,
+				C143E390CEB008F129B58418 /* WatchConnectivityService.swift in Sources */,
+				51DAC1E8462F954ECF7CE9E7 /* WatchDiaryView.swift in Sources */,
+				01EDAA1F77A0166423A212C8 /* WatchSharedStore.swift in Sources */,
+				54AF245D2923E8D43C6937E9 /* WatchSharedTypes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8B043169187ED255DA9E69E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B93B4B276848B95DA9BFA209 /* CalorieWidget.swift in Sources */,
+				FC44D23B0886AF0F94BA27C3 /* CalorieWidgetBundle.swift in Sources */,
+				3D1F520C49891A22657BFE89 /* WatchSharedStore.swift in Sources */,
+				0A178F5F48B810CF6D3AB0A3 /* WatchSharedTypes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C831735164A4A41B314B80EA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A01F189954EF1F716919AA54 /* CalorieTracker-watchOSWidget */;
+			targetProxy = F5C7E944B1E5D0673EA5A32A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7B463281950AC918489F8CC6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = macOS/macOS.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = macOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grunskiy.calorietracker;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		7F160ABC4E69429FFE0D3652 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = watchOS/watchOS.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = watchOS/Info.plist;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grunskiy.calorietracker.watch;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		A94D78DFB63E443EE1D4FF7D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = iOS/iOS.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R9V2GD92GD;
+				INFOPLIST_FILE = iOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grunskiy.calorietracker.ios;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B3AFDD311D1EB8D8F6BDFD59 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = iOS/iOS.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R9V2GD92GD;
+				INFOPLIST_FILE = iOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grunskiy.calorietracker.ios;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DF43BB79EDD77F6FDD9FB5B1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E2EB40E6C9B95D9FD77B8868 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = watchOSWidget/watchOSWidget.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = watchOSWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grunskiy.calorietracker.watch.widget;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		E8AA4A92C196C3930075E40A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = watchOS/watchOS.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = watchOS/Info.plist;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grunskiy.calorietracker.watch;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		EBFD14F678721574F9E52233 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = macOS/macOS.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = macOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grunskiy.calorietracker;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		EEAAF43FFB5A7B7A3BF1C2DA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FD60F182C704DB5D7F712255 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = watchOSWidget/watchOSWidget.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = watchOSWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grunskiy.calorietracker.watch.widget;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2A00862C27E5F328C231626A /* Build configuration list for PBXNativeTarget "CalorieTracker-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A94D78DFB63E443EE1D4FF7D /* Debug */,
+				B3AFDD311D1EB8D8F6BDFD59 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3EC41A01F24342BDF4D7642F /* Build configuration list for PBXNativeTarget "CalorieTracker-watchOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E8AA4A92C196C3930075E40A /* Debug */,
+				7F160ABC4E69429FFE0D3652 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		97F73FA3727341171118EB2A /* Build configuration list for PBXNativeTarget "CalorieTracker-macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EBFD14F678721574F9E52233 /* Debug */,
+				7B463281950AC918489F8CC6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E9D16DCA08F02FCB8F78E052 /* Build configuration list for PBXProject "CalorieTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EEAAF43FFB5A7B7A3BF1C2DA /* Debug */,
+				DF43BB79EDD77F6FDD9FB5B1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FE62E3CC221F8B82861A7D9B /* Build configuration list for PBXNativeTarget "CalorieTracker-watchOSWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E2EB40E6C9B95D9FD77B8868 /* Debug */,
+				FD60F182C704DB5D7F712255 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C9087E0AE535493BFBF445EF /* XCRemoteSwiftPackageReference "GRDB" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.29.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		922133FC443BA3C4D6EE2068 /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C9087E0AE535493BFBF445EF /* XCRemoteSwiftPackageReference "GRDB" */;
+			productName = GRDB;
+		};
+		C394D1A99EE79820C4103AA9 /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C9087E0AE535493BFBF445EF /* XCRemoteSwiftPackageReference "GRDB" */;
+			productName = GRDB;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = DACAFB4BE3FF8760DA0BAE36 /* Project object */;
+}
